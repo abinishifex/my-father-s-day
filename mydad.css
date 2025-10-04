@@ -1,0 +1,567 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.header-section{
+    position: relative;
+    height: 90vh;
+    background-color: brown;
+    background: url(images/6451-Fathers-Day-HD-Title-Slide.webp);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+.header-section::before{
+    position: absolute;
+    content: '';
+    z-index: 1;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+
+}
+.header-container{
+    position: relative;
+    flex: 1;
+    max-width: 50%;
+    margin-left: 44px;
+    z-index: 2;
+}
+.header-container h1{
+    color: rgb(255, 136, 0);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 56px;
+    text-align: center;
+}
+.typing-text {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid orange;
+  font-size: 2.5rem;
+  color: rgb(255, 136, 0);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.line1 {
+  width: 0ch;
+  animation: typing1 2s steps(20) forwards, blink 0.6s step-end infinite;
+}
+
+/* Animate second line with delay */
+.line2 {
+  width: 0ch;
+  animation: typing2 2s 2s steps(10) forwards, blink 0.6s step-end infinite;
+}
+
+/* Keyframes */
+@keyframes typing1 {
+  from { width: 0ch; }
+  to { width: 20ch; }
+}
+
+@keyframes typing2 {
+  from { width: 0ch; }
+  to { width: 10ch; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+/* Optional: stop blinking when done */
+.typed-done {
+  border-right: none;
+  animation: none;
+}
+
+
+.header-container p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 14px;
+}
+.photodad{
+    flex: 1;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.photodad img{
+    width: 370px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 80px;
+    border: 5px solid white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.yourmes h1{
+    background-color: #61b0ff;
+    margin-top: 12px;
+    padding: 12px;
+    margin-bottom: 18px;
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    font-size: 38px;
+    text-shadow: rebeccapurple;
+    
+}
+.message-section{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    color: #ffffff;
+    gap: 40px;
+}
+.mesphoto{
+    flex: 1;
+    max-width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mesphoto img{
+    margin-top: 30px;
+    height: 500px;
+    width: 350px;
+    border: 4px solid rgb(79, 79, 79);
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    
+}
+.mestext-container{
+   display: flex;
+   flex-direction: column;
+   max-width: 50%;
+   gap: 20px;
+    
+}
+.text-box{
+    margin-right: 44px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: rgb(12, 33, 59);
+    padding: 20px 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    overflow: hidden;
+    
+
+}
+.memory-section{
+    background-color: #104076;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 100%;
+    background-color: #f4f4f4;
+}
+.memory-container{
+    
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px; /* optional: controls how many fit in a row */
+    margin: auto;
+    flex-wrap: wrap;
+}
+.memory-photo{
+    height: 300px;
+    width: 280px;
+    perspective: 1000px;
+}
+.flip-card{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.flip-card-inner{
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s;
+    transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner{
+    transform: rotateY(180deg);
+}
+.flip-card-front,
+.flip-card-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.flip-card-front img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.flip-card-back{
+    background-color: #2c3e50;
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+}
+.memory-photo img{
+    height: 380px;
+    width: 340px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+.rotate{
+    height: 300px;
+    width: 280px;
+    perspective: 1000px;
+}
+.rotate-in{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.4s;
+    transform-style: preserve-3d;
+}
+.rotate:hover .rotate-in{
+    transform: rotateY(180deg);
+}
+.rotate-face ,
+.rotate-back{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.rotate-face img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.rotate-back{
+    background: #2c3e50;
+    color: white;
+    transform: rotateY(180deg);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.4;
+}
+.testimony-section{
+    margin-top: 40px;
+    text-align: center;
+    
+}
+.testimony-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+    
+}
+.testimony-box{
+    background: #1a2531;
+    padding: 20px;
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    
+}
+.testimony-box img{
+    object-fit: cover;
+    margin-bottom: 10px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    
+}
+.testimony-box h1{
+    margin: 10px 0 5px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: white;
+    
+}
+.testimony-box p{
+    color: rgb(210, 194, 194);
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 12px;
+    font-family: sans-serif;
+}
+.footer-section{
+  text-align: center;
+  color: brown;
+
+}
+.footer-section{
+  color: #fff;
+  font-family: arial;
+  width: 100%;
+
+}
+.footer-container{
+  position: relative;
+  padding: 10PX;
+  background: url(images/myo.jpg);
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.footer-container::before{
+  position: absolute;
+  content: '';
+  z-index: 1;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+}
+.footer-cards{
+ flex: 1 1 250px;
+ padding: 20px 40px;
+ margin-left: 38px;
+}
+.footer-cards h1{
+    color: rgb(255, 79, 15);
+  font-size: 56px;
+  margin-bottom: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.footer-cards p{
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+
+.middle-one,
+.middle-two,
+.right-card,
+.footer-cards{
+  position: relative;
+  z-index: 2;
+}
+.middle-one{
+  flex: 1 1 200px;
+}
+.middle-one h2{
+  font-size: 28px;
+  color: rgb(255, 73, 7);
+  margin-bottom: 22px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.middle-one a{
+    font-size: 18px;
+  text-decoration: none;
+  color: #e6e6e6;
+  line-height: 2.4;
+}
+.middle-one a:hover{
+  color: orangered;
+  transition: 0.05;
+   cursor: pointer;
+
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.middle-two{
+  flex: 1 1 200px;
+}
+.middle-two h2{
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.middle-two img{
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.9);
+}
+.text-all{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 56px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .memory-container,
+    .testimony-container,
+    .text-all {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-container {
+        max-width: 70%;
+        margin-left: 20px;
+    }
+
+    .mesphoto,
+    .mestext-container {
+        max-width: 100%;
+    }
+
+    .memory-photo,
+    .rotate {
+        width: 240px;
+        height: 260px;
+    }
+}
+
+@media (max-width: 992px) {
+    .header-section {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .header-container {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .photodad img {
+        width: 300px;
+        height: 400px;
+    }
+
+    .message-section {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .text-box {
+        margin-right: 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .footer-cards,
+    .middle-one,
+    .middle-two {
+        margin: 10px 0;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .photodad img {
+        width: 250px;
+        height: 350px;
+    }
+
+    .mesphoto img {
+        width: 90%;
+        height: auto;
+    }
+
+    .rotate {
+        width: 200px;
+        height: 220px;
+    }
+
+    .footer-cards h1 {
+        font-size: 40px;
+    }
+
+    .middle-one h2,
+    .middle-two h2 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-container h1 {
+        font-size: 36px;
+    }
+
+    .yourmes h1 {
+        font-size: 24px;
+    }
+
+    .footer-cards h1 {
+        font-size: 32px;
+    }
+
+    .text-all {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .footer-container {
+        gap: 10px;
+    }
+}
+
+/* Mobile-friendly adjustments */
+@media (max-width: 576px) {
+  .line1 {
+    animation: typing1-sm 2s steps(16) forwards, blink 0.6s step-end infinite;
+  }
+
+  .line2 {
+    animation: typing2-sm 2s 2s steps(10) forwards, blink 0.6s step-end infinite;
+  }
+
+  @keyframes typing1-sm {
+    from { width: 0ch; }
+    to { width: 16ch; }
+  }
+
+  @keyframes typing2-sm {
+    from { width: 0ch; }
+    to { width: 10ch; }
+  }
+}
+
